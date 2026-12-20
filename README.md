@@ -109,9 +109,9 @@ nohup bash run.sh > output.log 2>&1 &
 If you find this repository or our West Africa road surface product useful for your research, please consider citing our paper:
 
 ```bibtex
-@article{Lei2026WARE,
-  title   = {WARE-Net: Visual Foundation Model-Based Urban Road Extraction in West Africa from High-Resolution Remote Sensing Imagery},
-  author  = {Lei, Qi and Guo, Jianhua and Sun, Xin and Zhang, Rui and Liang, Dong and Sun, Zhongchang and Guo, Huadong},
+@article{Lei2026,
+  title   = {High-Resolution Remote Sensing Reveals Pervasive Road Hardening Inequality in West African Cities},
+  author  = {Lei, Qi and Guo, Jianhua and Sun, Zhongchang and Liang, Dong and Guo, Huadong},
   journal = {ISPRS Journal of Photogrammetry and Remote Sensing(Under review)},
   year    = {2026},
   note    = {Under review}
